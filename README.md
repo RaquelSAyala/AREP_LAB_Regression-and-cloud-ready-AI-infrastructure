@@ -90,7 +90,6 @@ Add screenshots (paste images below) showing:
 - Screenshot 3: Notebook 2 executed + plots
 
 ### Local vs SageMaker note
-Write 3–6 lines describing any differences you observed (kernel speed, available RAM, UI, etc.).
-
+Local execution offered a more immediate and familiar setup, ideal for quick development and debugging. In contrast, SageMaker, while requiring initial time to provision the environment, provides a consistent, cloud-managed kernel. We observed that the available RAM in SageMaker was more robust for potentially larger workloads, and its user interface offers integrated tools for project and resource management, which is beneficial for enterprise-scale projects.
 ## Author
 - Raquel Selma
