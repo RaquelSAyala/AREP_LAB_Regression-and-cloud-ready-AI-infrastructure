@@ -40,14 +40,6 @@ Key sections include:
 - Visualization of cost convergence over iterations.
 - Scatter plots of predicted vs. actual values.
 
-<div style="text-align: center;">
-  <em>[Insert screenshot of "Predicted vs Actual" plot for M1/M2 here]</em>
-</div>
-<br>
-<div style="text-align: center;">
-  <em>[Insert screenshot of "Cost vs Iterations" plot for M1/M2 here]</em>
-</div>
-
 ### 02_part2_polyreg.ipynb - Polynomial Regression and Multiple Features
 
 This notebook expands linear regression to polynomial and multiple feature models to improve stellar luminosity prediction. It introduces the concept of the design matrix (`X`) to handle multiple features and polynomial terms.
@@ -56,16 +48,6 @@ The models explored are:
 - **M1:** `w1*M + w2*T + b`
 - **M2:** `w1*M + w2*T + w3*M^2 + b`
 - **M3:** `w1*M + w2*T + w3*M^2 + w4*M*T + b`
-
-It demonstrates how different model complexities affect the cost function and prediction accuracy.
-
-<div style="text-align: center;">
-  <em>[Insert screenshot of "Predicted vs Actual" plot for M3 here]</em>
-</div>
-<br>
-<div style="text-align: center;">
-  <em>[Insert screenshot of "Cost vs Iterations" plot for M3 here]</em>
-</div>
 
 ## AWS SageMaker Execution Evidence (Mandatory)
 
@@ -84,7 +66,11 @@ Add screenshots (paste images below) showing:
 2. **Successful execution** (cells run + outputs visible).
 3. **At least one plot rendered** in SageMaker.
 
-> Paste screenshots here (replace these placeholders)
+<img width="1911" height="976" alt="image" src="https://github.com/user-attachments/assets/6aa1c414-2e5f-423d-b272-f40341480801" />
+
+<img width="1912" height="996" alt="image" src="https://github.com/user-attachments/assets/18d678f8-0f30-449e-b690-e20e19ada138" />
+
+
 
 ### Comparison: Local vs. AWS SageMaker Execution
 
