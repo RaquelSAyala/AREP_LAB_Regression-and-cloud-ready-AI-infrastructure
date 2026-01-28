@@ -60,7 +60,6 @@ The models explored are:
 4. Open each notebook and run **Kernel → Restart Kernel and Run All**.
 
 ### Screenshots to include
-Add screenshots (paste images below) showing:
 
 1. **Both notebooks visible/open** in SageMaker Studio.
 2. **Successful execution** (cells run + outputs visible).
